@@ -1,0 +1,13 @@
+/target/
+/.cabal-sandbox/
+/cabal.sandbox.config
+/dist-newstyle/
+/.lein-repl-history
+/.repl-history
+/classes/
+/pom.xml
+*.jar
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/tags
+.DS_Store
